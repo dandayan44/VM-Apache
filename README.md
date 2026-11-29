@@ -1,23 +1,46 @@
-### Creating an apache2 HTTP server ready to use with a DEMO site in 5 simple steps!  
-This Apache2 server is already configuered and ready to use as a DevOps method,
-all you need to do is:
-1. Download & install a VirtualBox, you can download it here:
-https://www.virtualbox.org/
+# Apache2 Web Server with Vagrant
 
-2. Download & install Vagrant, you can download it here:
-https://www.vagrantup.com/
+I created this project to set up an Apache2 web server with a demo website using Vagrant and VirtualBox.
 
-3. Download the "vm-apache2" Repo to your local computer, and make a folder for it [choose a name]: 
-https://github.com/matbuha/vm-apache2
+The idea is to make the setup simple and automated, so the server can be up and running with just one command.
 
-4. Open your CMD and enter the commands:
+### What You Need
 
- cd /[the folder you chose at 3. ]
+- VirtualBox: https://www.virtualbox.org/
+- Vagrant: https://developer.hashicorp.com/vagrant
 
- vagrant up
+### How to Run
 
-5. Go to your browser and enter the IP: 
+**1.** Install VirtualBox and Vagrant.
 
-   192.168.33.10
+**2.** Clone the repository to your computer:
 
-And your in!!
+```bash
+git clone https://github.com/matbuha/vm-apache2.git
+```
+
+**3.** Open CMD or terminal and go to the project folder:
+
+```bash
+cd vm-apache2
+```
+
+**4.** Start the virtual machine:
+
+```bash
+vagrant up
+```
+
+Vagrant will set up the virtual machine and configure the Apache2 server.
+
+**5.** Open your browser and go to:
+
+http://192.168.33.10
+
+You should now see the demo website running on your Apache2 server.
+
+### Technologies
+- Linux
+- Apache2
+- Vagrant
+- VirtualBox
